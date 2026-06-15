@@ -1,0 +1,2 @@
+# Sends the stock dashboard email every day at 8:00 AM local time.
+0 8 * * * /Users/rajchitambar/Projects/Stocks/run_daily_email_report.sh
